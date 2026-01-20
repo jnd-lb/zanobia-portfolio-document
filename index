@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio Website - Technical Specification Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #1e40af;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .meta {
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        h2 {
+            color: #1e40af;
+            font-size: 1.8em;
+            margin-top: 40px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #374151;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 12px;
+        }
+        
+        h4 {
+            color: #4b5563;
+            font-size: 1.1em;
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+        
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        code {
+            background: #f3f4f6;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #dc2626;
+        }
+        
+        pre {
+            background: #1f2937;
+            color: #f9fafb;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            margin: 15px 0;
+            font-size: 0.9em;
+        }
+        
+        pre code {
+            background: transparent;
+            color: #f9fafb;
+            padding: 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #e5e7eb;
+        }
+        
+        th {
+            background: #f3f4f6;
+            font-weight: 600;
+            color: #1f2937;
+        }
+        
+        tr:nth-child(even) {
+            background: #f9fafb;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .note {
+            background: #dbeafe;
+            border-left: 4px solid #2563eb;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .warning {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        
+        .feature-card {
+            background: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 5px;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        
+        .priority-high {
+            color: #dc2626;
+            font-weight: bold;
+        }
+        
+        .priority-medium {
+            color: #f59e0b;
+            font-weight: bold;
+        }
+        
+        .priority-low {
+            color: #10b981;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Portfolio Website</h1>
+            <h2 style="border:none; margin-top:10px; font-size:1.5em;">Technical Specification Document</h2>
+            <div class="meta">
+                <p><strong>Project Type:</strong> Full-Stack Web Application</p>
+                <p><strong>Frontend:</strong> React + Vite</p>
+                <p><strong>Backend:</strong> Node.js + Express</p>
+                <p><strong>Document Version:</strong> 1.0</p>
+                <p><strong>Last Updated:</strong> January 2026</p>
+            </div>
+        </header>
+
+        <section class="section">
+            <h2>1. Project Overview</h2>
+            <p>This document outlines the technical specifications for building a professional entry-level web developer portfolio website. The application will showcase projects, skills, experience, and provide a contact mechanism for potential employers or clients.</p>
+            
+            <div class="note">
+                <strong>Target Audience:</strong> Recruiters, hiring managers, potential clients, and fellow developers.
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>2. Core Features</h2>
+            
+            <h3>2.1 Essential Features (Priority: High)</h3>
+            
+            <div class="feature-card">
+                <h4>Hero/Landing Section</h4>
+                <ul>
+                    <li>Professional introduction with name and title</li>
+                    <li>Brief tagline or value proposition</li>
+                    <li>Call-to-action buttons (View Work, Contact Me)</li>
+                    <li>Professional photo or avatar</li>
+                    <li>Smooth scroll navigation</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h4>About Section</h4>
+                <ul>
+                    <li>Professional bio (200-300 words)</li>
+                    <li>Skills display (with icons/badges)</li>
+                    <li>Technologies proficiency levels</li>
+                    <li>Resume download button (PDF)</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h4>Projects Showcase</h4>
+                <ul>
+                    <li>Grid/card layout for projects</li>
+                    <li>Project thumbnails/screenshots</li>
+                    <li>Project title, description, and tech stack</li>
+                    <li>Links to live demo and GitHub repository</li>
+                    <li>Filter by technology/category</li>
+                    <li>Detailed project modal/page view</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h4>Contact Form</h4>
+                <ul>
+                    <li>Name, email, subject, and message fields</li>
+                    <li>Form validation (client and server-side)</li>
+                    <li>Email notification system</li>
+                    <li>Success/error feedback messages</li>
+                    <li>reCAPTCHA integration (optional but recommended)</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h4>Navigation</h4>
+                <ul>
+                    <li>Sticky/fixed navigation bar</li>
+                    <li>Smooth scrolling to sections</li>
+                    <li>Mobile responsive hamburger menu</li>
+                    <li>Active section highlighting</li>
+                </ul>
+            </div>
+
+            <h3>2.2 Secondary Features (Priority: Medium)</h3>
+            
+            <div class="feature-card">
+                <h4>Blog Section (Optional)</h4>
+                <ul>
+                    <li>Blog post listing with pagination</li>
+                    <li>Individual blog post pages</li>
+                    <li>Markdown support for content</li>
+                    <li>Categories and tags</li>
+                    <li>Search functionality</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h4>Testimonials/Recommendations</h4>
+                <ul>
+                    <li>Client or colleague testimonials</li>
+                    <li>Carousel or grid display</li>
+                    <li>Name, role, and company information</li>
+                </ul>
+            </div>
+
+            <div class="feature-card">
+                <h4>Admin Dashboard</h4>
+                <ul>
+                    <li>Authentication (login/logout)</li>
+                    <li>CRUD operations for projects</li>
+                    <li>CRUD operations for blog posts</li>
+                    <li>View contact form submissions</li>
+                    <li>Analytics dashboard (page views, visitors)</li>
+                </ul>
+            </div>
+
+            <h3>2.3 Nice-to-Have Features (Priority: Low)</h3>
+            
+            <ul>
+                <li>Dark/Light theme toggle</li>
+                <li>Multi-language support (i18n)</li>
+                <li>Live chat widget</li>
+                <li>Social media feed integration</li>
+                <li>Downloadable code snippets section</li>
+                <li>Interactive resume timeline</li>
+                <li>Animated statistics/counters</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>3. Technology Stack</h2>
+            
+            <h3>3.1 Frontend Technologies</h3>
+            <table>
+                <tr>
+                    <th>Technology</th>
+                    <th>Version</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>React</td>
+                    <td>^18.3.0</td>
+                    <td>UI library</td>
+                </tr>
+                <tr>
+                    <td>Vite</td>
+                    <td>^6.0.0</td>
+                    <td>Build tool and dev server</td>
+                </tr>
+                <tr>
+                    <td>React Router DOM</td>
+                    <td>^6.22.0</td>
+                    <td>Client-side routing</td>
+                </tr>
+                <tr>
+                    <td>Axios</td>
+                    <td>^1.6.0</td>
+                    <td>HTTP client</td>
+                </tr>
+                <tr>
+                    <td>Tailwind CSS / CSS Modules</td>
+                    <td>^3.4.0</td>
+                    <td>Styling</td>
+                </tr>
+                <tr>
+                    <td>Framer Motion</td>
+                    <td>^11.0.0</td>
+                    <td>Animations</td>
+                </tr>
+                <tr>
+                    <td>React Hook Form</td>
+                    <td>^7.50.0</td>
+                    <td>Form handling</td>
+                </tr>
+                <tr>
+                    <td>Zod</td>
+                    <td>^3.22.0</td>
+                    <td>Schema validation</td>
+                </tr>
+            </table>
+
+            <h3>3.2 Backend Technologies</h3>
+            <table>
+                <tr>
+                    <th>Technology</th>
+                    <th>Version</th>
+                    <th>Purpose</th>
+                </tr>
+                <tr>
+                    <td>Node.js</td>
+                    <td>^20.0.0</td>
+                    <td>Runtime environment</td>
+                </tr>
+                <tr>
+                    <td>Express</td>
+                    <td>^4.18.0</td>
+                    <td>Web framework</td>
+                </tr>
+                <tr>
+                    <td>MongoDB + Mongoose</td>
+                    <td>^8.0.0 / ^8.1.0</td>
+                    <td>Database and ODM</td>
+                </tr>
+                <tr>
+                    <td>JWT (jsonwebtoken)</td>
+                    <td>^9.0.0</td>
+                    <td>Authentication tokens</td>
+                </tr>
+                <tr>
+                    <td>bcryptjs</td>
+                    <td>^2.4.3</td>
+                    <td>Password hashing</td>
+                </tr>
+                <tr>
+                    <td>Nodemailer</td>
+                    <td>^6.9.0</td>
+                    <td>Email sending</td>
+                </tr>
+                <tr>
+                    <td>Express Validator</td>
+                    <td>^7.0.0</td>
+                    <td>Request validation</td>
+                </tr>
+                <tr>
+                    <td>Multer</td>
+                    <td>^1.4.5</td>
+                    <td>File uploads</td>
+                </tr>
+                <tr>
+                    <td>CORS</td>
+                    <td>^2.8.5</td>
+                    <td>Cross-origin requests</td>
+                </tr>
+                <tr>
+                    <td>dotenv</td>
+                    <td>^16.4.0</td>
+                    <td>Environment variables</td>
+                </tr>
+                <tr>
+                    <td>helmet</td>
+                    <td>^7.1.0</td>
+                    <td>Security headers</td>
+                </tr>
+                <tr>
+                    <td>express-rate-limit</td>
+                    <td>^7.1.0</td>
+                    <td>Rate limiting</td>
+                </tr>
+            </table>
+
+            <h3>3.3 Development Tools</h3>
+            <ul>
+                <li><code>nodemon</code> - Auto-restart server during development</li>
+                <li><code>eslint</code> - Code linting</li>
+                <li><code>prettier</code> - Code formatting</li>
+                <li><code>concurrently</code> - Run frontend and backend simultaneously</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>4. Frontend Architecture</h2>
+            
+            <h3>4.1 Folder Structure</h3>
+            <pre><code>portfolio-frontend/
+├── public/
+│   ├── favicon.ico
+│   ├── resume.pdf
+│   └── assets/
+│       └── images/
+├── src/
+│   ├── api/
+│   │   ├── axiosConfig.js
+│   │   ├── projectsApi.js
+│   │   ├── contactApi.js
+│   │   └── authApi.js
+│   ├── assets/
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── fonts/
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── Button.jsx
+│   │   │   ├── Input.jsx
+│   │   │   ├── Card.jsx
+│   │   │   ├── Modal.jsx
+│   │   │   ├── Loader.jsx
+│   │   │   └── ErrorMessage.jsx
+│   │   ├── layout/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Layout.jsx
+│   │   │   └── MobileMenu.jsx
+│   │   ├── sections/
+│   │   │   ├── Hero.jsx
+│   │   │   ├── About.jsx
+│   │   │   ├── Skills.jsx
+│   │   │   ├── Projects.jsx
+│   │   │   ├── Contact.jsx
+│   │   │   ├── Testimonials.jsx
+│   │   │   └── Blog.jsx
+│   │   └── features/
+│   │       ├── ProjectCard.jsx
+│   │       ├── ProjectModal.jsx
+│   │       ├── ProjectFilter.jsx
+│   │       ├── ContactForm.jsx
+│   │       ├── SkillBadge.jsx
+│   │       └── BlogCard.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── ProjectDetail.jsx
+│   │   ├── BlogPost.jsx
+│   │   ├── BlogList.jsx
+│   │   ├── NotFound.jsx
+│   │   └── admin/
+│   │       ├── Dashboard.jsx
+│   │       ├── Login.jsx
+│   │       ├── ProjectsManager.jsx
+│   │       └── BlogManager.jsx
+│   ├── hooks/
+│   │   ├── useProjects.js
+│   │   ├── useContact.js
+│   │   ├── useAuth.js
+│   │   ├── useScroll.js
+│   │   └── useTheme.js
+│   ├── context/
+│   │   ├── AuthContext.jsx
+│   │   ├── ThemeContext.jsx
+│   │   └── ProjectsContext.jsx
+│   ├── utils/
+│   │   ├── constants.js
+│   │   ├── helpers.js
+│   │   ├── validators.js
+│   │   └── formatters.js
+│   ├── styles/
+│   │   ├── index.css
+│   │   ├── variables.css
+│   │   └── animations.css
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── router.jsx
+├── .env.example
+├── .env.local
+├── .gitignore
+├── .eslintrc.json
+├── .prettierrc
+├── index.html
+├── package.json
+├── tailwind.config.js
+├── vite.config.js
+└── README.md</code></pre>
+
+            <h3>4.2 Key Components Description</h3>
+            
+            <h4>Common Components</h4>
+            <ul>
+                <li><strong>Button.jsx:</strong> Reusable button component with variants (primary, secondary, outline)</li>
+                <li><strong>Input.jsx:</strong> Form input component with validation states</li>
+                <li><strong>Card.jsx:</strong> Container component for content display</li>
+                <li><strong>Modal.jsx:</strong> Modal/dialog component for overlays</li>
+                <li><strong>Loader.jsx:</strong> Loading spinner/skeleton component</li>
+            </ul>
+
+            <h4>Layout Components</h4>
+            <ul>
+                <li><strong>Navbar.jsx:</strong> Main navigation bar with responsive menu</li>
+                <li><strong>Footer.jsx:</strong> Footer with social links and copyright</li>
+                <li><strong>Layout.jsx:</strong> Wrapper component for consistent page structure</li>
+            </ul>
+
+            <h4>Section Components</h4>
+            <ul>
+                <li><strong>Hero.jsx:</strong> Landing section with introduction</li>
+                <li><strong>About.jsx:</strong> About section with bio and skills</li>
+                <li><strong>Projects.jsx:</strong> Projects showcase grid</li>
+                <li><strong>Contact.jsx:</strong> Contact form section</li>
+            </ul>
+
+            <h3>4.3 State Management</h3>
+            <p>For this project, we'll use React Context API combined with custom hooks for state management. This approach is sufficient for a portfolio site and avoids unnecessary complexity.</p>
+            
+            <div class="note">
+                <strong>Note:</strong> If the application grows significantly, consider migrating to Redux Toolkit or Zustand.
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>5. Backend Architecture</h2>
+            
+            <h3>5.1 Folder Structure</h3>
+            <pre><code>portfolio-backend/
+├── src/
+│   ├── config/
+│   │   ├── database.js
+│   │   ├── email.js
+│   │   └── cloudinary.js
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── projectController.js
+│   │   ├── contactController.js
+│   │   ├── blogController.js
+│   │   └── uploadController.js
+│   ├── middleware/
+│   │   ├── auth.js
+│   │   ├── errorHandler.js
+│   │   ├── validator.js
+│   │   ├── rateLimiter.js
+│   │   └── upload.js
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Project.js
+│   │   ├── Contact.js
+│   │   └── BlogPost.js
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── projectRoutes.js
+│   │   ├── contactRoutes.js
+│   │   ├── blogRoutes.js
+│   │   └── index.js
+│   ├── services/
+│   │   ├── emailService.js
+│   │   ├── authService.js
+│   │   └── uploadService.js
+│   ├── utils/
+│   │   ├── apiResponse.js
+│   │   ├── logger.js
+│   │   ├── validators.js
+│   │   └── constants.js
+│   ├── app.js
+│   └── server.js
+├── uploads/
+├── .env.example
+├── .env
+├── .gitignore
+├── .eslintrc.json
+├── package.json
+└── README.md</code></pre>
+
+            <h3>5.2 API Endpoints</h3>
+            
+            <h4>Authentication Routes</h4>
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Endpoint</th>
+                    <th>Description</th>
+                    <th>Auth Required</th>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/auth/register</td>
+                    <td>Register new admin user</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/auth/login</td>
+                    <td>Admin login</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/auth/me</td>
+                    <td>Get current user</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/auth/logout</td>
+                    <td>Logout user</td>
+                    <td>Yes</td>
+                </tr>
+            </table>
+
+            <h4>Project Routes</h4>
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Endpoint</th>
+                    <th>Description</th>
+                    <th>Auth Required</th>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/projects</td>
+                    <td>Get all projects</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/projects/:id</td>
+                    <td>Get single project</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/projects</td>
+                    <td>Create new project</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>PUT</td>
+                    <td>/api/projects/:id</td>
+                    <td>Update project</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>DELETE</td>
+                    <td>/api/projects/:id</td>
+                    <td>Delete project</td>
+                    <td>Yes</td>
+                </tr>
+            </table>
+
+            <h4>Contact Routes</h4>
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Endpoint</th>
+                    <th>Description</th>
+                    <th>Auth Required</th>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/contact</td>
+                    <td>Submit contact form</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/contact</td>
+                    <td>Get all messages</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>DELETE</td>
+                    <td>/api/contact/:id</td>
+                    <td>Delete message</td>
+                    <td>Yes</td>
+                </tr>
+            </table>
+
+            <h4>Blog Routes (Optional)</h4>
+            <table>
+                <tr>
+                    <th>Method</th>
+                    <th>Endpoint</th>
+                    <th>Description</th>
+                    <th>Auth Required</th>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/blog</td>
+                    <td>Get all blog posts</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>GET</td>
+                    <td>/api/blog/:slug</td>
+                    <td>Get single blog post</td>
+                    <td>No</td>
+                </tr>
+                <tr>
+                    <td>POST</td>
+                    <td>/api/blog</td>
+                    <td>Create blog post</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>PUT</td>
+                    <td>/api/blog/:id</td>
+                    <td>Update blog post</td>
+                    <td>Yes</td>
+                </tr>
+                <tr>
+                    <td>DELETE</td>
+                    <td>/api/blog/:id</td>
+                    <td>Delete blog post</td>
+                    <td>Yes</td>
+                </tr>
+            </table>
+
+            <h3>5.3 Database Schema</h3>
+            
+            <h4>User Model</h4>
+            <pre><code>{
+  username: String (required, unique),
+  email: String (required, unique),
+  password: String (required, hashed),
+  role: String (default: 'admin'),
+  createdAt: Date,
+  updatedAt: Date
+}</code></pre>
+
+            <h4>Project Model</h4>
+            <pre><code>{
+  title: String (required),
+  description: String (required),
+  longDescription: String,
+  technologies: [String],
+  category: String,
+  featured: Boolean (default: false),
+  image: String (URL),
+  images: [String],
+  githubUrl: String,
+  liveUrl: String,
+  orderIndex: Number,
+  createdAt: Date,
+  updatedAt: Date
+}</code></pre>
+
+            <h4>Contact Model</h4>
+            <pre><code>{
+  name: String (required),
+  email: String (required),
+  subject: String,
+  message: String (required),
+  read: Boolean (default: false),
+  replied: Boolean (default: false),
+  createdAt: Date
+}</code></pre>
+
+            <h4>BlogPost Model (Optional)</h4>
+            <pre><code>{
+  title: String (required),
+  slug: String (required, unique),
+  content: String (required),
+  excerpt: String,
+  author: ObjectId (ref: 'User'),
+  tags: [String],
+  category: String,
+  featuredImage: String,
+  published: Boolean (default: false),
+  views: Number (default: 0),
+  createdAt: Date,
+  updatedAt: Date
+}</code></pre>
+        </section>
+
+        <section class="section">
+            <h2>6. Package Installation Commands</h2>
+            
+            <h3>6.1 Frontend Packages</h3>
+            <pre><code># Create Vite + React project
+npm create vite@latest portfolio-frontend -- --template react
+cd portfolio-frontend
+
+# Core dependencies
+npm install react-router-dom axios
+
+# UI and styling
+npm install tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+# Animations
+npm install framer-motion
+
+# Form handling
+npm install react-hook-form @hookform/resolvers zod
+
+# Icons
+npm install lucide-react
+
+# Dev dependencies
+npm install -D eslint prettier eslint-config-prettier</code></pre>
+
+            <h3>6.2 Backend Packages</h3>
+            <pre><code># Initialize Node.js project
+mkdir portfolio-backend
+cd portfolio-backend
+npm init -y
+
+# Core dependencies
+npm install express mongoose dotenv cors helmet
+
+# Authentication & Security
+npm install jsonwebtoken bcryptjs express-validator express-rate-limit
+
+# Email
+npm install nodemailer
+
+# File uploads
+npm install multer cloudinary
+
+# Development
+npm install -D nodemon eslint prettier</code></pre>
+        </section>
+
+        <section class="section">
+            <h2>7. Environment Variables</h2>
+            
+            <h3>7.1 Frontend (.env.local)</h3>
+            <pre><code>VITE_API_URL=http://localhost:5000/api
+VITE_SITE_NAME=Your Portfolio
+VITE_RECAPTCHA_SITE_KEY=your_recaptcha_site_key</code></pre>
+
+            <h3>7.2 Backend (.env)</h3>
+            <pre><code>NODE_ENV=development
+PORT=5000
+
+# Database
+MONGODB_URI=mongodb://localhost:27017/portfolio
+# OR for MongoDB Atlas:
+# MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/portfolio
+
+# JWT
+JWT_SECRET=your_super_secret_jwt_key_here
+JWT_EXPIRE=7d
+
+# Email Configuration (Gmail example)
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USER=your_email@gmail.com
+EMAIL_PASSWORD=your_app_specific_password
+EMAIL_FROM=your_email@gmail.com
+
+# Cloudinary (for image uploads)
+CLOUDINARY_CLOUD_NAME=your_cloud_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_
